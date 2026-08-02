@@ -1,0 +1,15 @@
+import React from 'react'
+import Comp3 from "./Comp3";
+
+const Comp2 = () => {
+
+  
+  return (
+    <div>
+      <h1>component 2 inside comp1</h1>
+      <Comp3/>
+    </div>
+  )
+}
+
+export default Comp2
